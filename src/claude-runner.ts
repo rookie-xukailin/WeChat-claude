@@ -65,7 +65,8 @@ function safetyToArgs(level: SafetyLevel): { allowed: string[]; disallowed: stri
       return {
         allowed: [],
         disallowed: [],
-        mode: "default",
+        mode: "bypassPermissions",
+    
       };
   }
 }
