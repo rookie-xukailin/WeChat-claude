@@ -29,6 +29,14 @@ const ConfigSchema = z.object({
   maxMessageChars: z.number().int().min(100).default(2000),
   alertOnTools: z.array(z.string()).default(["Bash"]),
 
+  notifyEnabled: z.boolean().default(false),
+  notifyChannel: z.string().default("openclaw-weixin"),
+  notifyAccount: z.string().default("c598feaee73d-im-bot"),
+  notifyTarget: z.string().default(""),
+  notifyBin: z.string().default("openclaw"),
+  notifyTaskPrefix: z.boolean().default(true),
+  notifyMaxChars: z.number().int().min(100).default(1800),
+
   logLevel: z.enum(["fatal", "error", "warn", "info", "debug", "trace"]).default("info"),
   logRotationDays: z.number().int().min(1).default(14),
 });
